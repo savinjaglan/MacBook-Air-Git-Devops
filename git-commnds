@@ -1,0 +1,16 @@
+ 104  git status
+  105  git add .
+  106  git status
+  107  git commit -m 'this is 1st commit'
+  108  git status
+  109  ls
+  110  rm testing
+  111  ls
+  112  git status
+  113  git restore testing
+  114  ls
+  115  ls
+  116  clear
+  117  ls
+  118  git status
+  119  git restore testing testing pau
